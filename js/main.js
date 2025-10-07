@@ -26,46 +26,7 @@ const modules = [
 ];
 
 const builderRoot = document.getElementById('encounter28-builder');
-
-function createModuleAccordion(module, index) {
-  const details = document.createElement('details');
-  details.className = 'module';
-  if (index === 0) {
-    details.setAttribute('open', '');
-  }
-
-  const summary = document.createElement('summary');
-  summary.className = 'module__summary';
-
-  const summaryText = document.createElement('div');
-  summaryText.className = 'module__summary-text';
-
-  const title = document.createElement('h2');
-  title.className = 'module__title';
-  title.textContent = module.title;
-  summaryText.appendChild(title);
-
-  if (module.description) {
-    const description = document.createElement('p');
-    description.className = 'module__description';
-    description.textContent = module.description;
-    summaryText.appendChild(description);
-  }
-
-  const chevron = document.createElement('span');
-  chevron.className = 'module__chevron';
-  chevron.setAttribute('aria-hidden', 'true');
-
-  summary.append(summaryText, chevron);
-
-  const content = document.createElement('div');
-  content.className = 'module__content';
-
-  details.append(summary, content);
-  builderRoot.appendChild(details);
-
-  return { details, content };
-}
+const template = document.getElementById('module-loader');
 
 function notify() {
   if (typeof equipmentModule.update === 'function') {
@@ -80,9 +41,13 @@ function notify() {
 }
 
 async function init() {
-  for (const [index, module] of modules.entries()) {
-    const { content } = createModuleAccordion(module, index);
-    await module.render(content, state, notify);
+  for (const module of modules) {
+    const clone = template.content.firstElementChild.cloneNode(true);
+    clone.querySelector('h2').textContent = module.title;
+    clone.querySelector('.module__description').textContent = module.description || '';
+    const container = clone.querySelector('.module__content');
+    builderRoot.appendChild(clone);
+    await module.render(container, state, notify);
   }
   notify();
 }

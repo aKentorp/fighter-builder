@@ -24,117 +24,55 @@ body {
 .layout {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 1.5rem 1rem 2.5rem;
+  padding: 2rem 1rem 4rem;
 }
 
 .hero {
   text-align: center;
-  margin-bottom: 1rem;
+  margin-bottom: 2rem;
 }
 
 .hero h1 {
-  margin: 0 0 0.35rem;
-  font-size: 2.3rem;
-  letter-spacing: 0.06em;
+  margin: 0 0 0.5rem;
+  font-size: 2.8rem;
+  letter-spacing: 0.08em;
 }
 
 .hero p {
   margin: 0 auto;
-  max-width: 55ch;
+  max-width: 60ch;
   color: var(--muted);
-  font-size: 0.95rem;
 }
 
 .builder {
   display: grid;
-  gap: 0.6rem;
+  gap: 1.5rem;
 }
 
 .module {
   background: rgba(18, 18, 18, 0.85);
   border: 1px solid var(--border);
   border-radius: 0.75rem;
+  padding: 1.5rem;
   box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.2);
-  overflow: hidden;
 }
 
-
-.module summary {
-  list-style: none;
-}
-
-.module summary::-webkit-details-marker {
-  display: none;
-}
-
-.module__summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.85rem 1.1rem;
-  cursor: pointer;
-  background: rgba(30, 30, 30, 0.6);
-  transition: background 0.2s ease;
-}
-
-.module__summary:hover {
-  background: rgba(217, 121, 37, 0.14);
-}
-
-.module__summary:focus-visible {
-  outline: 2px solid var(--focus);
-  outline-offset: 2px;
-}
-
-.module[open] .module__summary {
-  background: rgba(30, 30, 30, 0.9);
-  border-bottom: 1px solid var(--border);
-}
-
-.module[open] .module__summary:hover {
-  background: rgba(30, 30, 30, 0.9);
-}
-
-.module__summary-text {
+.module__header {
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
+  gap: 0.3rem;
+  margin-bottom: 1rem;
 }
 
-.module__title {
+.module__header h2 {
   margin: 0;
-  font-size: 1.15rem;
+  font-size: 1.6rem;
 }
 
-.module__description {
+.module__header p {
   margin: 0;
   color: var(--muted);
-  font-size: 0.85rem;
-}
-
-.module__description:empty {
-  display: none;
-}
-
-.module__chevron {
-  width: 1rem;
-  height: 1rem;
-  border-right: 2px solid var(--muted);
-  border-bottom: 2px solid var(--muted);
-  transform: rotate(-45deg);
-  transition: transform 0.2s ease, border-color 0.2s ease;
-}
-
-.module[open] .module__chevron {
-  transform: rotate(45deg);
-  border-color: var(--accent);
-}
-
-.module__content {
-  padding: 1rem 1.2rem 1.2rem;
-  display: grid;
-  gap: 1rem;
+  font-size: 0.95rem;
 }
 
 .field-grid {
