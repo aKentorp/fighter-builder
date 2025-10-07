@@ -23,20 +23,6 @@ A modular web-based roster builder for the fan-made **Encounter 28** ruleset. Th
    The script will look for a container with the `encounter28-builder` id; if you omit it the builder creates its own layout.
 3. Because all logic is client-side and uses native ES modules, no additional tooling is required.
 
-## Deploying and previewing with GitHub Pages
-If you have already pushed the repository to GitHub you can use Pages to host a live preview and to embed the tool elsewhere.
-
-1. Open the repository settings on GitHub and locate **Pages**.
-2. Set **Source** to `Deploy from a branch`, choose the branch you published (typically `main`) and the `/root` folder, then click **Save**.
-3. After a short build the site will be available at `https://<your-username>.github.io/<repo-name>/`. The builder loads directly from `index.html`, so visiting that URL is all you need for a live preview.
-4. To embed the Pages build on another site (including Blogger), reuse the same `<link>` and `<script type="module">` tags from above, but point them to the Pages URL instead of a custom domain. For example:
-   ```html
-   <link rel="stylesheet" href="https://<your-username>.github.io/<repo-name>/css/styles.css">
-   <div id="encounter28-builder"></div>
-   <script type="module" src="https://<your-username>.github.io/<repo-name>/js/main.js"></script>
-   ```
-5. Anytime you push updates to the repository, GitHub Pages automatically redeploys the latest version—refresh the published URL to see the changes.
-
 ## Folder structure
 ```
 css/                 – global styling

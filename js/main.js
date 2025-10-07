@@ -41,9 +41,9 @@ function notify() {
 }
 
 async function init() {
-  for (const [index, module] of modules.entries()) {
+  for (const module of modules) {
     const clone = template.content.firstElementChild.cloneNode(true);
-    clone.querySelector('.module__title').textContent = module.title;
+    clone.querySelector('h2').textContent = module.title;
     clone.querySelector('.module__description').textContent = module.description || '';
     const container = clone.querySelector('.module__content');
     builderRoot.appendChild(clone);
