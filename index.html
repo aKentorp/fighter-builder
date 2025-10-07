@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Encounter 28 Team Builder</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <header class="hero">
+        <h1>Encounter 28 Team Builder</h1>
+        <p>
+          Build custom fighters for Encounter 28 by selecting stats, weapons,
+          equipment, abilities and feats. Each section is modular, making it
+          easy to extend the builder with more options.
+        </p>
+      </header>
+      <section id="encounter28-builder" class="builder" aria-live="polite"></section>
+    </main>
+    <template id="module-loader">
+      <details class="module" data-module>
+        <summary class="module__summary">
+          <div class="module__summary-text">
+            <h2 class="module__title"></h2>
+            <p class="module__description"></p>
+          </div>
+          <span class="module__chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="module__content"></div>
+      </details>
+    </template>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

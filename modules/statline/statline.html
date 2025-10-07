@@ -1,0 +1,56 @@
+<div class="field-grid field-grid--two">
+  <div>
+    <label for="fighter-name">Fighter Name</label>
+    <input id="fighter-name" name="fighter-name" type="text" placeholder="Captain Exemplarius" />
+  </div>
+  <div>
+    <label for="fighter-keywords">Keywords</label>
+    <input id="fighter-keywords" name="fighter-keywords" type="text" placeholder="Adeptus Astartes, Leader" />
+  </div>
+</div>
+<div class="field-grid field-grid--two">
+  <div>
+    <label for="fighter-notes">Narrative Notes</label>
+    <textarea id="fighter-notes" name="fighter-notes" placeholder="Background story, appearance, etc."></textarea>
+  </div>
+    <div class="group">
+      <h3 class="group__title">Points Snapshot <span id="statline-points">16 pts</span></h3>
+      <p class="group__subtitle">
+        Start from the baseline human soldier (16 pts) and adjust stats using the Encounter 28 ratios.
+      </p>
+      <ul id="statline-breakdown" class="option-list"></ul>
+    </div>
+</div>
+<div class="group">
+  <h3 class="group__title">Statline</h3>
+  <div class="field-grid field-grid--three">
+    <div>
+      <label for="stat-move">Move (5" - 8")</label>
+      <input id="stat-move" name="stat-move" type="number" min="5" max="8" step="1" />
+    </div>
+    <div>
+      <label for="stat-def">DEF (5+ - 11+)</label>
+      <input id="stat-def" name="stat-def" type="number" min="5" max="11" step="1" />
+    </div>
+    <div>
+      <label for="stat-ap">AP (2 - 4)</label>
+      <input id="stat-ap" name="stat-ap" type="number" min="2" max="4" step="1" />
+    </div>
+    <div>
+      <label for="stat-hp">HP (3+)</label>
+      <input id="stat-hp" name="stat-hp" type="number" min="3" max="99" step="1" />
+    </div>
+    <div>
+      <label for="stat-atk">ATK (3 - 5)</label>
+      <input id="stat-atk" name="stat-atk" type="number" min="3" max="5" step="1" />
+    </div>
+    <div>
+      <label for="stat-fight">Fight (5+ - 11+)</label>
+      <input id="stat-fight" name="stat-fight" type="number" min="5" max="11" step="1" />
+    </div>
+    <div>
+      <label for="stat-shoot">Shoot (5+ - 11+)</label>
+      <input id="stat-shoot" name="stat-shoot" type="number" min="5" max="11" step="1" />
+    </div>
+  </div>
+</div>
